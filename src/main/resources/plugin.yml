@@ -1,0 +1,15 @@
+name: BlockGenerator
+version: 1.0
+main: com.farhanaali.blockgenerator.BlockGenerator
+api-version: 1.17
+
+commands:
+  setboundary:
+    description: Set boundary points
+    usage: /setboundary <1|2>
+  defineboundary:
+    description: Define a named boundary
+    usage: /defineboundary <name>
+  generateblocks:
+    description: Generate blocks in a named boundary
+    usage: /generateblocks <boundaryName> <blockName>
